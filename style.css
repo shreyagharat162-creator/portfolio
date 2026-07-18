@@ -1,0 +1,322 @@
+/* General Styling */
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#eef4ff;
+    font-family:Arial, Helvetica, sans-serif;
+    color:#333;
+    line-height:1.8;
+    padding:40px;
+}
+
+/* Main Heading */
+
+h1{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:25px;
+    border-radius:12px;
+    font-size:40px;
+    margin-bottom:30px;
+}
+
+/* Section Headings */
+
+h2{
+    color:#1e3a8a;
+    border-left:6px solid #1e3a8a;
+    padding-left:10px;
+    margin-top:30px;
+    margin-bottom:15px;
+}
+
+h3{
+    color:#2563eb;
+    margin-top:15px;
+}
+
+/* Paragraph */
+
+p{
+    background:white;
+    padding:18px;
+    border-radius:10px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Horizontal Line */
+
+hr{
+    border:none;
+    margin:25px 0;
+}
+
+/* Header */
+
+header{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:30px;
+    border-radius:12px;
+    margin-bottom:35px;
+}
+
+header h1{
+    background:none;
+    margin:0;
+    padding:0;
+    box-shadow:none;
+}
+
+.subtitle{
+    font-size:18px;
+    margin-top:10px;
+    margin-bottom:20px;
+    color:#3176d1;
+}
+ 
+nav{
+    position: sticky;
+    top: 0;
+    background: #1e3a8a;
+    padding: 15px 0;
+    margin-top: 15px;
+    z-index: 1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+/* Lists */
+
+ul{
+    background:white;
+    padding:20px 40px;
+    border-radius:10px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+li{
+    margin:10px 0;
+}
+
+/* Footer */
+
+footer{
+    margin-top:50px;
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:12px;
+    font-size:15px;
+}
+
+footer p{
+    background:transparent;
+    padding:0;
+    border-radius:0;
+    box-shadow:none;
+    color:white;
+}
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-top: 15px;
+}
+
+form label {
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+form button {
+    background: #1e3a8a;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form button:hover {
+    background: #2563eb;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    form {
+        padding: 15px;
+    }
+
+    input,
+    textarea,
+    button {
+        font-size: 16px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+}
+
+/* Project Cards */
+
+.project-card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0px 8px 18px rgba(0,0,0,0.15);
+}
+
+.project-card h3{
+    color:#1e3a8a;
+    margin-bottom:10px;
+}
+
+/* Responsive Design */
+
+@media (max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    header{
+        padding:20px;
+    }
+
+    header h1{
+        font-size:30px;
+    }
+
+    .subtitle{
+        font-size:15px;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:10px;
+    }
+
+    nav a{
+        margin:5px;
+        font-size:15px;
+    }
+
+    h2{
+        font-size:24px;
+    }
+
+    p,
+    ul,
+    .project-card,
+    form{
+        padding:15px;
+    }
+
+    form button{
+        width:100%;
+    }
+}
+
+.resume-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#ffd700;
+    color:#1e3a8a;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.resume-btn:hover{
+    background:white;
+    color:#1e3a8a;
+}
+
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#1e3a8a;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:16px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+#topBtn:hover{
+    background:#2563eb;
+}
